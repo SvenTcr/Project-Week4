@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Better Banking webapp</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    
+    <main>
+        
+       <div class="container">
+    <div class="block"><h2>Algemene rekening</h2>
+        <h2>Uw totaal:</h2>
+    <p>€<span id="algemeenSaldo">1000</span></p>
+</div>
+    <div class="block"><h2>Spaar rekening</h2>
+         <h2>Uw totaal:</h2>
+    <p>€<span id="spaarSaldo">12500</span></p>
+
+    </div>
+</div>
+
+<div class="bottom-container">
+    <div class="bottom-block"></div>
+    <div class="bottom-block"></div>
+</div>
+<section id="buttons">
+    <div id="notification"></div>
+    <input type="number" id="bedrag" placeholder="Bedrag">
+    <button id="overschrijving" onclick="Newoverschrijving()">Nieuwe overschrijving</button>
+</section>
+
+<script src="app.js"></script>
+    </main>
+ 
+</body>
+</html>
